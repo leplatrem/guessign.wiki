@@ -2,6 +2,8 @@
 
 Nous voulons créer une bibliothèque de signes, universelle, vectorielle et libre d'utilisation!
 
+![exemple signes vectoriesl](http://img.933k.org/images/capturhph.png)
+
 ## Pourquoi ?
 
 Il existe des milliers de sites Web, dictionnaires et bibliothèques en ligne, dédiés aux langues des signes. Pourquoi vouloir recommencer ?
@@ -113,6 +115,9 @@ Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin (
 
 ## Qui sommes-nous ?
 
+* Sungja R.
+* Marie-Paule K.
+* [Simon Bats](http://simonbats.com/). Designer et développeur Web.
 * [Mathieu Leplatre](http://mathieu-leplatre.info/) (*développeur*). Auteur du [logiciel libre Subtivals](http://subtivals.org/), dédié à la projection de sous-titres pour sourds et malentendants, et de [guess-sign](http://leplatrem.github.io/guessign/), un petit jeu en ligne pour deviner les signes.
 
 
@@ -126,6 +131,3 @@ Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin (
 * Créer quelques supports éducatifs pour valider les premiers visuels
 * Animer des ateliers pour apprendre à contribuer des signes
 * Créer une activité GCompris pour apprendre à lire aux malentendants, ou aux entendants à signer!
-
-
-## Webographie
