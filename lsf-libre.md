@@ -40,28 +40,64 @@ Contrairement aux photos, les illustrations produites ne seront pas obligatoirem
 
 Chaque visuel pourra être recherché par mot clé et téléchargé par langue sur une page Web minimaliste.
 
-Tout le monde pourra s'approprier, corriger, améliorer et ajouter des signes.
-
-Nous envisageons d'utiliser le Web, et en particulier des plateformes comme [Github](https://fr.wikipedia.org/wiki/GitHub), pour construire et enrichir la bibliothèque à plusieurs. Nous construirons la bibliothèque de signes avec la même philosophie que les logiciels libres!
+Tout le monde pourra s'approprier, corriger, améliorer et ajouter des signes. Nous construirons la bibliothèque de signes avec la même philosophie que les logiciels libres!
 
 La licence libre permettra de publier le contenu de la bibliothèque sur plusieurs plateformes existantes (ex. [thenounproject](http://thenounproject.com/term/sign-language/), [openclipart](https://thenounproject.com/term/sign-language/2338/)).
 
 
 ## Pour qui ?
 
+Le format, la license d'utilisation et le côté schématique des signes ouvre énormément de possibilités quand aux usages.
+
 ![Multi-supports](http://img.933k.org/images/multimedia.png)
+
+Nous avons cependant déjà identifiés ces besoins concrets, auprès d'acteurs et d'associations du monde des sourds: 
+
+* Supports d’**apprentissage et d’enseignement des langues signées** (*pédagogie à l'école, jeux, cartes-mémo, coloriages, …*)
+* **Affichettes** accessibilité (*éléments de conversation au bar, orientation dans un festival ou évènement*)
+* Créer un **jeu de cartes à imprimer** soi-même (*variante de Time's Up, cohésion entendants-sourds*)
+* Activité dans le jeu éducatif open source **GCompris** (*chiffres, lettres, mots...*)
+* **Accessibilité** sur les sites Web (*épeler automatiquement, illustrer, menus, résumés de page…*)
+
 
 ## Comment ?
 
+Évidemment, nous sommes conscients de la quantité de travail à fournir pour construire une bibliothèque avec des milliers de mots.
+
+C'est pourquoi nous souhaitons nous appuyer sur une série d'éléments réutilisables pour accélérer la création des signes.
+
+
 ### Éléments à assembler
+
+Les différents éléments réutilisables seront regroupés dans des fichiers, indépendamment des langues.
+
+Pour créer un nouveau mot, un simple copier-coller des éléments suffira pour démarrer! 
 
 ![Assemblage des éléments du corps](http://img.933k.org/images/assemble.jpg)
 
+Avec quelques dizaines d'éléments, il est possible de commencer à décrire un vocabulaire, le logiciel de dessin permettant de tourner, inverser ou étirer. 
+
+À terme, nous estimons qu'il faudra une centaine de «mains» pour permettre de contribuer des nouveaux mots sans devoir retoucher les éléments.
+
+Cette approche permet également de garantir un minimum d'homogénéité graphique au sein de la bibliothèque.
+
+
 ### Représenter le mouvement
+
+Le logiciel de dessin permet de controler l'aspect des contours des objets (pointillés, opacité, etc.), ce qui permet de représenter le mouvement de manière universelle, à la manière des bandes dessinées.
 
 ![Représentation du mouvement avec des flèches](http://img.933k.org/images/movemesus.png)
 
+Une bibliothèque de simples flèches pourra rendre explicites les mouvements amples. 
+
+
 ### Plateforme collaborative
+
+Nous souhaitons commencer avec une plateforme comme [Github](https://fr.wikipedia.org/wiki/GitHub), pour construire et enrichir la bibliothèque à plusieurs.
+
+Dans un premier temps, les fichiers seront téléchargés, édités sur le poste de travail avec un logiciel comme Inkscape, et les résultats renvoyés sur la plateforme. Nous mettrons à profit notre expérience dans le monde des logiciels libres pour animer et gérer les contributions.
+
+À terme, nous pourrons envisager d'avoir une application Web, avec un véritable éditeur en ligne (*comme les pour [les avatars](http://faceyourmanga.com)...*)
 
 
 ## Participer
@@ -86,6 +122,10 @@ Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin (
 * Communiquer sur le projet
 * Trouver un(e) illustratrice/eur motivé(e) pour faire les premiers pas
 * Mettre en ligne le projet
+* Créer un premier jet d’éléments comprenant l’alphabet, les chiffres et quelques mots simples
+* Créer quelques supports éducatifs pour valider les premiers visuels
+* Animer des ateliers pour apprendre à contribuer des signes
 * Créer une activité GCompris pour apprendre à lire aux malentendants, ou aux entendants à signer!
+
 
 ## Webographie
