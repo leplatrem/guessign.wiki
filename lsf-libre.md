@@ -44,7 +44,7 @@ Chaque visuel pourra être recherché par mot clé et téléchargé par langue s
 
 Tout le monde pourra s'approprier, corriger, améliorer et ajouter des signes. Nous construirons la bibliothèque de signes avec la même philosophie que les logiciels libres!
 
-La licence libre permettra de publier le contenu de la bibliothèque sur plusieurs plateformes existantes (ex. [thenounproject](http://thenounproject.com/term/sign-language/), [openclipart](https://thenounproject.com/term/sign-language/2338/)).
+La licence libre permettra aussi de publier le contenu de la bibliothèque sur plusieurs plateformes existantes (ex. [thenounproject](http://thenounproject.com/term/sign-language/), [openclipart](https://thenounproject.com/term/sign-language/2338/)).
 
 
 ## Pour qui ?
@@ -97,7 +97,7 @@ Une bibliothèque de simples flèches pourra rendre explicites les mouvements am
 
 Nous souhaitons commencer avec une plateforme comme [Github](https://fr.wikipedia.org/wiki/GitHub), pour construire et enrichir la bibliothèque à plusieurs.
 
-Dans un premier temps, les fichiers seront téléchargés, édités sur le poste de travail avec un logiciel comme Inkscape, et les résultats renvoyés sur la plateforme. Nous mettrons à profit notre expérience dans le monde des logiciels libres pour animer et gérer les contributions.
+Dans un premier temps, les fichiers seront téléchargés, édités sur le poste de travail avec un logiciel [comme Inkscape](https://inkscape.org), et les résultats renvoyés sur la plateforme. Nous mettrons à profit notre expérience dans le monde des logiciels libres pour animer et gérer les contributions.
 
 À terme, nous pourrons envisager d'avoir une application Web, avec un véritable éditeur en ligne (*comme les pour [les avatars](http://faceyourmanga.com)...*)
 
@@ -108,7 +108,7 @@ Si vous êtes intéressés pour suivre l'avancement du projet, rejoignez notre m
 
 À ce stade du projet, nous sommes surtout à la recherche d'un(e) illustrat(rice/eur) pour concevoir les premiers éléments de base, et donner l'identité graphique!
 
-Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin ([comme Inkscape](https://inkscape.org)) et de soumettre les créations!
+Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin et de soumettre les créations!
 
 > Si tu es développeur Web et que tu es motivé pour créer une petite application pour naviguer dans la bibliothèque, rejoins-nous!
 
