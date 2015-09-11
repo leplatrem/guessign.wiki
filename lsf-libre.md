@@ -6,6 +6,14 @@ Nous voulons créer une bibliothèque de signes, universelle, vectorielle et lib
 
 Il existe des milliers de sites Web, dictionnaires et bibliothèques en ligne, dédiés aux langues des signes. Pourquoi vouloir recommencer ?
 
+### License libre
+
+Les licences d'utilisation des contenus disponibles ne sont pas toujours ouvertes (copyright, utilisation impossible hors site, ...). 
+
+Il est donc très difficile de s'approprier les contenus, et surtout de les améliorer ou de contribuer.
+
+Nous souhaitons construire une bibliothèque de signes qui soit dans le **domaine public** (*Creative Commons CC-0*).
+
 ### Vectorielle
 
 Les formats des contenus disponibles sont variés, mais la plupart sont des vidéos, photos animées, ou dessins numérisés, ce qui limite les usages. Notamment à cause de la présence d'un fond obscur, ou d'un manque de résolution ou de netteté.
@@ -16,22 +24,28 @@ Le format vectoriel présente de nombreux avantages:
 * **Assemblage** *(manipulation d'objets ou groupes d'objets plutôt que de pixels — bras, main, …)*
 * **Déclinable** *(appropriation du contenu facilitée — couleurs, proportions, …)*
 * **Multi-supports** *(impression papier, sites Web, applications, ...)*
-* **Qualité constante** *(pas de notion de qualité de la caméra ou de l'appareil photo notamment)*
+* **Neutre et anonyme** *(celui ou celle qui contribue n'expose pas son visage)*
+* **Qualité constante** *(pas de notion de qualité de la caméra ou de l'appareil photo)*
 
-De plus, le [format standard SVG](https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics) est supporté par de nombreux logiciels (et navigateurs Web).
+De plus, le [format vectoriel standard SVG](https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics) est supporté par de nombreux logiciels (et navigateurs Web).
 
 ### Universelle
 
-Chaque lettre, chiffre ou mot sera décliné dans les langues choisies
-Par la suite le multilingue sera le fruit des contributions ponctuelles
-Les illustrations devront être les plus universelles possibles (enfants, femmes, hommes, couleur de peau, → dont soit abstraites/cartoons soit pluri-ethniques)
-Les illustrations devront être les plus schématiques possibles (visages, bustes, vêtements...)
+La bibliothèque sera internationale. Chaque lettre, chiffre ou mot pourra être décliné dans différentes langues, selon les envies des contributeurs. Pour commencer, nous nous focaliserons probablement sur la langue des signes française.
+
+Contrairement aux photos, les illustrations produites ne seront pas obligatoirement à l'image des contributeurs. Elles feront preuve de diversité (enfants, femmes, hommes, multiethnique ...) et le plus schématique possible (visages, bustes, vêtements...).
+
 
 ### Collaborative
 
-### License libre
+Chaque visuel pourra être recherché par mot clé et téléchargé par langue sur une page Web minimaliste.
 
-Les licences d'utilisation ne sont pas toujours ouvertes (copyright, utilisation impossible hors site, ...). 
+Tout le monde pourra s'approprier, corriger, améliorer et ajouter des signes.
+
+Nous envisageons d'utiliser le Web, et en particulier des plateformes comme [Github](https://fr.wikipedia.org/wiki/GitHub), pour construire et enrichir la bibliothèque à plusieurs. Nous construirons la bibliothèque de signes avec la même philosophie que les logiciels libres!
+
+La licence libre permettra de publier le contenu de la bibliothèque sur plusieurs plateformes existantes (ex. [thenounproject](http://thenounproject.com/term/sign-language/), [openclipart](https://thenounproject.com/term/sign-language/2338/)).
+
 
 ## Pour qui ?
 
