@@ -115,7 +115,7 @@ Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin e
 
 ## Qui sommes-nous ?
 
-* [Hocine "Seejayer"](http://www.arboresign.com/). Hacktiviste Sourd (President de l'asso Arbore'Sign)
+* [Sj Rideaf "Seejayer"](http://www.arboresign.fr). Hacktiviste Sourd (President de l'asso Arbore'Sign)
 * Sungja R.
 * Marie-Paule K.
 * [Simon Bats](http://simonbats.com/). Designer et développeur Web.
