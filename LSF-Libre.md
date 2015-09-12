@@ -61,7 +61,7 @@ Nous avons cependant déjà identifiés ces besoins concrets, auprès d'acteurs 
 * **Affichettes** accessibilité (*éléments de conversation au bar, orientation dans un festival ou évènement*)
 * Créer un **jeu de cartes à imprimer** soi-même (*variante de Time's Up, cohésion entendants-sourds*)
 * Activité dans le jeu éducatif open source **GCompris** (*chiffres, lettres, mots...*)
-* **Accessibilité** sur les sites Web (*épeler automatiquement, illustrer, menus, résumés de page…*)
+* **Accessibilité** sur les sites Web (*épeler automatiquement, claviers virtuels, illustrations, menus, résumés de page…*)
 
 
 ## Comment ?
@@ -143,7 +143,7 @@ Exemples de contenus libres et vectoriels
 
 * [Dictionnaire japonais à base de photos décalquées](https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%89%8B%E8%A9%B1#.E7.94.BB.E5.83.8F.E3.82.92.E7.94.A8.E3.81.84.E3.81.9F.E5.85.B7.E4.BD.93.E4.BE.8B) (*Libre et vectoriel, non schématique*)
 * [Quelques «mains» sur openclipart](https://openclipart.org/search/?query=sign+language) (*Libre et vectoriel, mais aucun mot*)
-* [Quelques icônes sur TheNounProject](http://thenounproject.com) (*Vectoriel et parfois libre, mais aucun mot*)
+* [Quelques icônes sur TheNounProject](http://thenounproject.com/term/sign-language/) (*Vectoriel et parfois libre, mais aucun mot*)
 
 Exemples de contenus non libres et/ou non vectoriels
 
