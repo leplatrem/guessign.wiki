@@ -94,7 +94,7 @@ Le logiciel de dessin permet de controler l'aspect des contours des objets (poin
 
 Une bibliothèque de simples flèches pourra rendre explicites les mouvements amples. 
 
-![lexique, plateforme, iconicité](http://img.933k.org/images/capturisi.png) (*exemple non vectoriel du projet PRESTO*)
+![lexique, plateforme, iconicité](http://img.933k.org/images/capturisi.png) <br /> (*exemple non vectoriel du projet PRESTO*)
 
 
 ### Plateforme collaborative
