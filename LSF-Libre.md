@@ -121,8 +121,8 @@ Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin e
 ## Qui sommes-nous ?
 
 * [Sj Rideaf "Seejayer"](http://www.arboresign.fr). Hacktiviste Sourd (President de l'asso Arbore'Sign)
-* Sungja R.
-* Marie-Paule K.
+* Sungja Reboul, Association des Parents d’Enfants Sourds de Midi Pyrénées.
+* Marie Paule Kellerhals, enseignante et responsable pédagogique des classes LSF, Ramonville.
 * [Simon Bats](http://simonbats.com/). Designer et développeur Web.
 * [Mathieu Leplatre](http://mathieu-leplatre.info/) (*développeur*). Auteur du [logiciel libre Subtivals](http://subtivals.org/), dédié à la projection de sous-titres pour sourds et malentendants, et de [guess-sign](http://leplatrem.github.io/guessign/), un petit jeu en ligne pour deviner les signes.
 
