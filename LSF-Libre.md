@@ -41,11 +41,10 @@ Contrairement aux photos, les illustrations produites ne seront pas obligatoirem
 
 ### Collaborative
 
-La bibliothèque sera construite avec l'aide de contributeurs bénévoles.
-
 Chaque visuel pourra être recherché par mot clé et téléchargé par langue sur une page Web minimaliste.
 
-Tout le monde pourra s'approprier, corriger, améliorer et ajouter des signes. Nous construirons la bibliothèque de signes avec la même philosophie que les logiciels libres!
+Tout le monde pourra s'approprier, corriger, améliorer et ajouter des signes. 
+La bibliothèque sera donc construite avec l'aide de contributeurs bénévoles. Nous encadrerons le projet avec la même philosophie que les logiciels libres!
 
 La licence libre permettra aussi de publier le contenu de la bibliothèque sur plusieurs plateformes existantes (ex. [thenounproject](http://thenounproject.com/term/sign-language/), [openclipart](https://openclipart.org/search/?query=sign+language)).
 
@@ -115,13 +114,13 @@ Si vous êtes intéressés pour suivre l'avancement du projet, rejoignez notre m
 
 Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin et de soumettre les créations!
 
-> Si tu es développeur Web et que tu es motivé pour créer une petite application pour naviguer dans la bibliothèque, rejoins-nous!
+> Si tu es développeur Web et que tu es motivé pour créer une petite application afin de naviguer dans la bibliothèque, rejoins-nous!
 
 
 ## Qui sommes-nous ?
 
 * [Sj Rideaf "Seejayer"](http://www.arboresign.fr). Hacktiviste Sourd (President de l'asso Arbore'Sign)
-* Sungja Reboul, Association des Parents d’Enfants Sourds de Midi Pyrénées.
+* [Sungja Reboul](http://www.apes-mp.fr/), Association des Parents d’Enfants Sourds de Midi Pyrénées.
 * Marie Paule Kellerhals, enseignante et responsable pédagogique des classes LSF, Ramonville.
 * [Simon Bats](http://simonbats.com/). Designer et développeur Web.
 * [Mathieu Leplatre](http://mathieu-leplatre.info/) (*développeur*). Auteur du [logiciel libre Subtivals](http://subtivals.org/), dédié à la projection de sous-titres pour sourds et malentendants, et de [guess-sign](http://leplatrem.github.io/guessign/), un petit jeu en ligne pour deviner les signes.
