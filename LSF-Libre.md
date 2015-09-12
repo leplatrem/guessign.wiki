@@ -39,9 +39,9 @@ La bibliothèque sera internationale. Chaque lettre, chiffre ou mot pourra être
 
 Contrairement aux photos, les illustrations produites ne seront pas obligatoirement à l'image des contributeurs. Elles feront preuve de diversité (enfants, femmes, hommes, multiethnique ...) et le plus schématique possible (visages, bustes, vêtements...).
 
-![lexique, plateforme, iconicité](http://img.933k.org/images/capturisi.png)
-
 ### Collaborative
+
+La bibliothèque sera construite avec l'aide de contributeurs bénévoles.
 
 Chaque visuel pourra être recherché par mot clé et téléchargé par langue sur une page Web minimaliste.
 
@@ -94,6 +94,8 @@ Le logiciel de dessin permet de controler l'aspect des contours des objets (poin
 ![Représentation du mouvement avec des flèches](http://img.933k.org/images/movemesus.png)
 
 Une bibliothèque de simples flèches pourra rendre explicites les mouvements amples. 
+
+![lexique, plateforme, iconicité](http://img.933k.org/images/capturisi.png) (*exemple non vectoriel du projet PRESTO*)
 
 
 ### Plateforme collaborative
@@ -158,6 +160,10 @@ Exemples de contenus non libres et/ou non vectoriels
 * [Exemples de supports pour une classe CM2](http://www.ec-la-deymarde.ac-aix-marseille.fr/spip/spip.php?article137) (*hétérogènes, très faible résolution*)
 * [Exemples de représentation du mouvement](http://www.krupukz.com/64052-sign-language-numbers-1-100) (*faible résolution, partiel*)
 * Logiciel [PhotoSigne](http://www.irit.fr/presto/Ressources/Photosigne/Photosigne-modeEmploi.pdf) (*Ajout automatique de flèches sur à partir de la Webcam*)
+
+Théorie
+
+* [Configurations et main dominante](http://www.lsfdico-injsmetz.fr/recherche-par-signe-de-la-main-deux-mains.php)
 
 Dictionnaires vidéo
 
