@@ -140,23 +140,23 @@ Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin e
 Exemples de contenus
 
 * [Dictionnaire japonais à base de photos décalquées](https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%89%8B%E8%A9%B1#.E7.94.BB.E5.83.8F.E3.82.92.E7.94.A8.E3.81.84.E3.81.9F.E5.85.B7.E4.BD.93.E4.BE.8B) (*Libre et vectoriel*)
+* [Quelques «mains» sur openclipart](https://openclipart.org/search/?query=sign+language) (*Libre et vectoriel, mais aucun mot*)
+* [Quelques icônes sur TheNounProject](http://thenounproject.com) (*Vectoriel et parfois libre, aucun mot*)
 * [Dictionnaire espagnol pour enfants](https://plus.google.com/photos/114393153629658637671/albums/5533136202902298385) (*Non vectoriel, license inconnue*)
-* [Dictionnaire de dessins numérisés](https://sites.google.com/site/languesignes/dico)
-* [Jeu de cartes «Dites-le en langue des signes»](http://www.signesdesens.org/produit/jeu-dites-le-en-langue-des-signes/)
+* [Dictionnaire de dessins numérisés](https://sites.google.com/site/languesignes/dico) (*Flou, faible résolution*)
+* [Jeu de cartes «Dites-le en langue des signes»](http://www.signesdesens.org/produit/jeu-dites-le-en-langue-des-signes/) (*Cartes construites sur le principe des éléments réutilisables*)
 * [Collections de signes à imprimer](http://www.signlanguageprintables.com/category/collection) (*payant*)
 * [Cartes a imprimer, jeux etc.](http://signplanet.net/KidCarer/KCprint.asp) (*Non vectoriel ou payant*)
 * [Signes pour enfants](http://www.kindersigns.com/dictionary/signs.html) (*Images faibles résolution, non libres*)
 * [SpreadTheSign](http://spreadthesign.com) (*vaste de collection de vidéos multilignes*)
 * [Dictionnaire sourds.net](http://www.sourds.net/dicolsf/) (*plusieurs milliers de vidéos en LSF*)
-* [Exemples de supports pour une classe CM2](http://www.ec-la-deymarde.ac-aix-marseille.fr/spip/spip.php?article137)
-* [La langue des signes est-elle universelle ?](http://theses.univ-lyon2.fr/documents/getpart.php?id=lyon2.1998.abonucci&part=1935)
-* [Exemples de représentation du mouvement](http://www.krupukz.com/64052-sign-language-numbers-1-100)
-* [Signes pour bébés](https://www.babysleepsite.com/baby-sleep-support/baby-sign-language-baby-sleep/)
-* [Quelques «mains» sur openclipart](https://openclipart.org/search/?query=sign+language)
-* [Quelques icônes sur TheNounProject](http://thenounproject.com)
+* [Exemples de supports pour une classe CM2](http://www.ec-la-deymarde.ac-aix-marseille.fr/spip/spip.php?article137) (*hétérogènes, faible résolution*)
+* [La langue des signes est-elle universelle ?](http://theses.univ-lyon2.fr/documents/getpart.php?id=lyon2.1998.abonucci&part=1935) (*exemples de tracés sur photographies*)
+* [Exemples de représentation du mouvement](http://www.krupukz.com/64052-sign-language-numbers-1-100) (*faible résolution, partiel*)
+* [Signes pour bébés](https://www.babysleepsite.com/baby-sleep-support/baby-sign-language-baby-sleep/) (*schématique, faible résolution*)
 
  
 Pistes graphiques
 
+* http://adolfrodriguez.com
 * https://dribbble.com/shots/895942-Spells-dribbble-sign-language-GIF
-
