@@ -44,7 +44,7 @@ Chaque visuel pourra être recherché par mot clé et téléchargé par langue s
 
 Tout le monde pourra s'approprier, corriger, améliorer et ajouter des signes. Nous construirons la bibliothèque de signes avec la même philosophie que les logiciels libres!
 
-La licence libre permettra aussi de publier le contenu de la bibliothèque sur plusieurs plateformes existantes (ex. [thenounproject](http://thenounproject.com/term/sign-language/), [openclipart](https://thenounproject.com/term/sign-language/2338/)).
+La licence libre permettra aussi de publier le contenu de la bibliothèque sur plusieurs plateformes existantes (ex. [thenounproject](http://thenounproject.com/term/sign-language/), [openclipart](https://openclipart.org/search/?query=sign+language)).
 
 
 ## Pour qui ?
@@ -149,6 +149,8 @@ Exemples de contenus
 * [La langue des signes est-elle universelle ?](http://theses.univ-lyon2.fr/documents/getpart.php?id=lyon2.1998.abonucci&part=1935)
 * [Exemples de représentation du mouvement](http://www.krupukz.com/64052-sign-language-numbers-1-100)
 * [Signes pour bébés](https://www.babysleepsite.com/baby-sleep-support/baby-sign-language-baby-sleep/)
+* [Quelques «mains» sur openclipart](https://openclipart.org/search/?query=sign+language)
+* [Quelques icônes sur TheNounProject](http://thenounproject.com)
 
  
 Pistes graphiques
