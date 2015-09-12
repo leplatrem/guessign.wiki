@@ -160,6 +160,7 @@ Exemples de contenus non libres et/ou non vectoriels
 * [Exemples de supports pour une classe CM2](http://www.ec-la-deymarde.ac-aix-marseille.fr/spip/spip.php?article137) (*hétérogènes, très faible résolution*)
 * [Exemples de représentation du mouvement](http://www.krupukz.com/64052-sign-language-numbers-1-100) (*faible résolution, partiel*)
 * Logiciel [PhotoSigne](http://www.irit.fr/presto/Ressources/Photosigne/Photosigne-modeEmploi.pdf) (*Ajout automatique de flèches sur à partir de la Webcam*)
+* [Tutoriel pour décalquer un signe à partir d'une photo](http://www.irit.fr/presto/VideosLexique/Tutoriel-Carcassonne-x.mov) (*Lexique PRESTO*)
 
 Théorie
 
