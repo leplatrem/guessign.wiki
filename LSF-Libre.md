@@ -147,6 +147,7 @@ Exemples de contenus
 * [Cartes a imprimer, jeux etc.](http://signplanet.net/KidCarer/KCprint.asp) (*Non vectoriel ou payant*)
 * [Signes pour enfants](http://www.kindersigns.com/dictionary/signs.html) (*Images faibles résolution, non libres*)
 * [SpreadTheSign](http://spreadthesign.com) (*vaste de collection de vidéos multilignes*)
+* [Dictionnaire sourds.net](http://www.sourds.net/dicolsf/) (*plusieurs milliers de vidéos en LSF*)
 * [Exemples de supports pour une classe CM2](http://www.ec-la-deymarde.ac-aix-marseille.fr/spip/spip.php?article137)
 * [La langue des signes est-elle universelle ?](http://theses.univ-lyon2.fr/documents/getpart.php?id=lyon2.1998.abonucci&part=1935)
 * [Exemples de représentation du mouvement](http://www.krupukz.com/64052-sign-language-numbers-1-100)
