@@ -39,6 +39,7 @@ La bibliothèque sera internationale. Chaque lettre, chiffre ou mot pourra être
 
 Contrairement aux photos, les illustrations produites ne seront pas obligatoirement à l'image des contributeurs. Elles feront preuve de diversité (enfants, femmes, hommes, multiethnique ...) et le plus schématique possible (visages, bustes, vêtements...).
 
+![lexique, plateforme, iconicité](http://img.933k.org/images/capturisi.png)
 
 ### Collaborative
 
@@ -146,6 +147,7 @@ Exemples de contenus libres et vectoriels
 Exemples de contenus non libres et/ou non vectoriels
 
 * [Jeu de cartes «Dites-le en langue des signes»](http://www.signesdesens.org/produit/jeu-dites-le-en-langue-des-signes/) (*Cartes construites sur le principe des éléments réutilisables*)
+* [Lexique LSF informatique (PRESTO)](http://www.irit.fr/presto/lexique.html) (*Libre, non vectoriel, tracé sur photographies*)
 * [Dictionnaire espagnol pour enfants](https://plus.google.com/photos/114393153629658637671/albums/5533136202902298385) (*Non vectoriel, license inconnue*)
 * [Dictionnaire de dessins numérisés](https://sites.google.com/site/languesignes/dico) (*Flou, faible résolution*)
 * [Collections de signes à imprimer](http://www.signlanguageprintables.com/category/collection) (*Vectoriel, payant, très peu de mots*)
@@ -155,6 +157,7 @@ Exemples de contenus non libres et/ou non vectoriels
 * [La langue des signes est-elle universelle ?](http://theses.univ-lyon2.fr/documents/getpart.php?id=lyon2.1998.abonucci&part=1935) (*exemples de tracés sur photographies*)
 * [Exemples de supports pour une classe CM2](http://www.ec-la-deymarde.ac-aix-marseille.fr/spip/spip.php?article137) (*hétérogènes, très faible résolution*)
 * [Exemples de représentation du mouvement](http://www.krupukz.com/64052-sign-language-numbers-1-100) (*faible résolution, partiel*)
+* Logiciel [PhotoSigne](http://www.irit.fr/presto/Ressources/Photosigne/Photosigne-modeEmploi.pdf) (*Ajout automatique de flèches sur à partir de la Webcam*)
 
 Dictionnaires vidéo
 
