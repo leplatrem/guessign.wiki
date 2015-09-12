@@ -115,6 +115,7 @@ Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin e
 
 ## Qui sommes-nous ?
 
+* [Hocine "Seejayer"](http://www.arboresign.com/). Hacktiviste Sourd (President de l'asso Arbore'Sign)
 * Sungja R.
 * Marie-Paule K.
 * [Simon Bats](http://simonbats.com/). Designer et développeur Web.
@@ -153,5 +154,4 @@ Exemples de contenus
 Pistes graphiques
 
 * https://dribbble.com/shots/895942-Spells-dribbble-sign-language-GIF
-
 
