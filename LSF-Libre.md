@@ -29,6 +29,8 @@ Le format vectoriel présente de nombreux avantages:
 * **Neutre et anonyme** *(celui ou celle qui contribue n'expose pas son visage)*
 * **Qualité constante** *(pas de notion de qualité de la caméra ou de l'appareil photo)*
 
+![Inkscape, copie d'écran](http://img.933k.org/images/vector.png)
+
 De plus, le [format vectoriel standard SVG](https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics) est supporté par de nombreux logiciels (et navigateurs Web).
 
 ### Universelle
