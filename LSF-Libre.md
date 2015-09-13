@@ -64,7 +64,7 @@ Nous avons cependant déjà identifiés ces besoins concrets, auprès d'acteurs 
 * Créer un **jeu de cartes à imprimer** soi-même (*variante de Time's Up, cohésion entendants-sourds*)
 * Activité dans le jeu éducatif open source **GCompris** (*chiffres, lettres, mots...*)
 * **Accessibilité** sur les sites Web (*épeler automatiquement, claviers virtuels, illustrations, menus, résumés de page…*)
-
+* **Mémos**, permettant aux interprêtes de pouvoir noter un signe pour ne pas l'oublier
 
 ## Comment ?
 
