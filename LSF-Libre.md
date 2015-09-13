@@ -1,5 +1,7 @@
 # Langue des signes vectorielle
 
+> Cette page est un brouillon, pour la création de notre site Web.
+
 Nous voulons créer une bibliothèque de signes, universelle, vectorielle et libre d'utilisation!
 
 ![exemple signes vectoriesl](http://img.933k.org/images/capturhph.png)
