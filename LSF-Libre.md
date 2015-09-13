@@ -108,9 +108,9 @@ Dans un premier temps, les fichiers seront téléchargés, édités sur le poste
 
 ## Participer
 
-Si vous êtes intéressés pour suivre l'avancement du projet, rejoignez notre mailing-list.
+Si vous êtes intéressés pour suivre l'avancement du projet, rejoignez notre mailing-list (*en cours de création*)!
 
-À ce stade du projet, nous sommes surtout à la recherche d'un(e) illustrat(rice/eur) pour concevoir les premiers éléments de base, et donner l'identité graphique!
+À ce stade du projet, nous sommes surtout **à la recherche d'un(e) illustrat(rice/eur)** pour concevoir les premiers éléments de base, et donner l'identité graphique!
 
 Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin et de soumettre les créations!
 
