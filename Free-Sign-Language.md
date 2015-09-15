@@ -4,7 +4,7 @@
 
 We want to create a library of signs, universal, vectorial and free to use!
 
-! [example vectorial signs](http://img.933k.org/images/capturhph.png)
+![example vectorial signs](http://img.933k.org/images/capturhph.png)
 
 ## What for ?
 
