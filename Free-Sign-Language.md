@@ -26,7 +26,7 @@ The vector format has many advantages:
 
 * **Resizable** *(lossless stretch or resize)*
 * **Assemble** *(manipulation of objects or groups of objects rather than pixels - arms, hands, ...)*
-* **Customizable** *(ownership of the content easier - color, proportions, ...) *
+* **Customizable** *(ownership of the content easier - color, proportions, ...)*
 * **Multimedia** *(paper printing, websites, software, ...)*
 * **Neutral and anonymous** *(the person who contributes does not expose her face)*
 * **Constant quality** *(no concept of quality of the camera)*
