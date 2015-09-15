@@ -121,7 +121,7 @@ Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin e
 
 ## Qui sommes-nous ?
 
-* [Sj Rideaf "Seejayer"](http://www.arboresign.fr). Hacktiviste Sourd (President de l'asso Arbore'Sign)
+* [Sj Rideaf](http://www.rideaf.me), President de l'association [Arbore'Sign](http://www.arboresign.fr)
 * [Sungja Reboul](http://www.apes-mp.fr/), Association des Parents d’Enfants Sourds de Midi Pyrénées.
 * Marie Paule Kellerhals, enseignante et responsable pédagogique des classes LSF, Ramonville.
 * [Simon Bats](http://simonbats.com/). Designer et développeur Web.
