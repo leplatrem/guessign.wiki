@@ -121,8 +121,10 @@ Par la suite, il suffira d'assembler les éléments avec un logiciel de dessin e
 
 ## Qui sommes-nous ?
 
-* [Sj Rideaf](http://www.rideaf.me)(*Sourdéveloppeur*), President de l'association [Arbore'Sign](http://www.arboresign.fr), Conseiller technique en accessibilité universelle [Liberté0](http://www.liberte0.org),
+* [Sj Rideaf](http://www.rideaf.me) (*Sourdéveloppeur LSF*), President de l'association [Arbore'Sign](http://www.arboresign.fr), 
+Conseiller technique en accessibilité universelle [Liberté0](http://www.liberte0.org),
 Artiste multimédia [Patch-Work](http://www.patch-work.fr) chez [Mix'Art Myrys](http://mixart-myrys.org)
+Animateur LSF, projet pédagogique LSF 
 * [Sungja Reboul](http://www.apes-mp.fr/), Association des Parents d’Enfants Sourds de Midi Pyrénées.
 * Marie Paule Kellerhals, enseignante et responsable pédagogique des classes LSF, Ramonville.
 * [Simon Bats](http://simonbats.com/). Designer et développeur Web.
