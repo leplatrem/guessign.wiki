@@ -16,7 +16,7 @@ The licenses of the available content are not always open (copyright, can not us
 
 It is therefore very difficult to take advantage of the contents, and especially to improve them or contribute.
 
-We want to build a library whose signs will be in the **public domain** (*Creative Commons CC-0*).
+We want to build a library whose signs will be in the **public domain** *(Creative Commons CC-0*).
 
 ### Vector
 
@@ -96,7 +96,7 @@ The design software allows to control the appearance of object contours (dashed,
 
 A simple arrows library will help making explicit larger movements. Some words or expressions may also be described using two signs, side-by-side.
 
-![lexicon platform, iconicity](http://img.933k.org/images/capturisi.png) <br /> (* non vector example of PRESTO project *)
+![lexicon platform, iconicity](http://img.933k.org/images/capturisi.png) <br /> *(non vector example of PRESTO project)*
 
 
 ### Collaborative platform
@@ -110,7 +110,7 @@ In the long term, we can consider having a Web application with a true line edit
 
 ## Participate
 
-If you are interested to follow the progress of the project, join our mailing list (* in progress *)!
+If you are interested to follow the progress of the project, join our mailing list *(in progress)*!
 
 At this stage of the project, **we are mostly looking for an illustrator** to design the first basic elements and give the graphic identity!
 
@@ -125,7 +125,7 @@ Thereafter, simply assemble the components with a drawing program and submit you
 * [Reboul Sungja](http://www.apes-mp.fr/), Association of Parents of Deaf Midi Pyrenees.
 * Kellerhals Marie Paule, head teacher of French Sign Language classes Ramonville.
 * [Simon Bats](http://simonbats.com/). Designer and Web Developer.
-* [Mathieu Leplatre](http://mathieu-leplatre.info/) (*Developer*). Author of [Subtivals](http://subtivals.org/), an open source software dedicated to the projection of subtitles for deaf and hearing impaired, and [guess-sign](http://leplatrem.github.io/guessign /), a small online game to guess signs from videos.
+* [Mathieu Leplatre](http://mathieu-leplatre.info/) *(Developer*). Author of [Subtivals](http://subtivals.org/), an open source software dedicated to the projection of subtitles for deaf and hearing impaired, and [guess-sign](http://leplatrem.github.io/guessign /), a small online game to guess signs from videos.
 
 
 ## The roadmap
@@ -143,25 +143,25 @@ Thereafter, simply assemble the components with a drawing program and submit you
 
 Examples of free content and Vector
 
-* [Japanese dictionary based on photos](https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%89%8B%E8%A9%B1#.E7.94.BB.E5.83.8F.E3.82.92.E7.94.A8.E3.81.84.E3.81.9F.E5.85.B7.E4.BD.93.E4.BE.8B) (* Free and vector, but not schematic *)
-* [Some "hands" on openclipart](https://openclipart.org/search/?query=sign+language) (* Free and vector, but no word *)
-* [Some icons on TheNounProject](http://thenounproject.com/term/sign-language/) (* Vector and sometimes free, but no word *)
+* [Japanese dictionary based on photos](https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%89%8B%E8%A9%B1#.E7.94.BB.E5.83.8F.E3.82.92.E7.94.A8.E3.81.84.E3.81.9F.E5.85.B7.E4.BD.93.E4.BE.8B) *(Free and vector, but not schematic)*
+* [Some "hands" on openclipart](https://openclipart.org/search/?query=sign+language) *(Free and vector, but no word)*
+* [Some icons on TheNounProject](http://thenounproject.com/term/sign-language/) *(Vector and sometimes free, but no word)*
 
 Examples of non-free content and / or non-vector
 
-* [Card game "Say it in sign language"](http://www.signesdesens.org/produit/jeu-dites-le-en-langue-des-signes/) (* Cards built on the principle reusable items *)
-* [Glossary IT LSF (PRESTO)](http://www.irit.fr/presto/lexique.html) (* Free, no vector, drawn on photographs *)
-* [Spanish Dictionary for Children](https://plus.google.com/photos/114393153629658637671/albums/5533136202902298385) (* Not vector, unknown license *)
-* [Dictionary of scanned drawings](https://sites.google.com/site/languesignes/dico) (* Blur, low resolution *)
-* [Sign Collections print](http://www.signlanguageprintables.com/category/collection) (* Vector, not free, very few words *)
-* [Printable cards, games etc.](http://signplanet.net/KidCarer/KCprint.asp) (* not vector or not free *)
-* [Children Signs](http://www.kindersigns.com/dictionary/signs.html) (* high resolution images not available *)
-* [Baby Signs](https://www.babysleepsite.com/baby-sleep-support/baby-sign-language-baby-sleep/) (* Schematic , but low resolution *)
-* [Is the universal sign language?](http://theses.univ-lyon2.fr/documents/getpart.php?id=lyon2.1998.abonucci&part=1935) (* Examples patterns on photographs *)
-* [Sample media for CM2 class](http://www.ec-la-deymarde.ac-aix-marseille.fr/spip/spip.php?article137) (*heterogeneous very low resolution *)
-* [Movement representation examples](http://www.krupukz.com/64052-sign-language-numbers-1-100) (* low resolution and partial *)
-* Software [PhotoSigne](http://www.irit.fr/presto/Ressources/Photosigne/Photosigne-modeEmploi.pdf) (* Automatically adding arrows on signs from the Webcam *)
-* [Tutorial to trace a sign from a photo](http://www.irit.fr/presto/VideosLexique/Tutoriel-Carcassonne-x.mov) (* Glossary * PRESTO)
+* [Card game "Say it in sign language"](http://www.signesdesens.org/produit/jeu-dites-le-en-langue-des-signes/) *(Cards built on the principle reusable items)*
+* [Glossary IT LSF (PRESTO)](http://www.irit.fr/presto/lexique.html) *(Free, no vector, drawn on photographs)*
+* [Spanish Dictionary for Children](https://plus.google.com/photos/114393153629658637671/albums/5533136202902298385) *(Not vector, unknown license)*
+* [Dictionary of scanned drawings](https://sites.google.com/site/languesignes/dico) *(Blur, low resolution)*
+* [Sign Collections print](http://www.signlanguageprintables.com/category/collection) *(Vector, not free, very few words)*
+* [Printable cards, games etc.](http://signplanet.net/KidCarer/KCprint.asp) *(not vector or not free)*
+* [Children Signs](http://www.kindersigns.com/dictionary/signs.html) *(high resolution images not available)*
+* [Baby Signs](https://www.babysleepsite.com/baby-sleep-support/baby-sign-language-baby-sleep/) *(Schematic , but low resolution)*
+* [Is the universal sign language?](http://theses.univ-lyon2.fr/documents/getpart.php?id=lyon2.1998.abonucci&part=1935) *(Examples patterns on photographs)*
+* [Sample media for CM2 class](http://www.ec-la-deymarde.ac-aix-marseille.fr/spip/spip.php?article137) *(heterogeneous very low resolution)*
+* [Movement representation examples](http://www.krupukz.com/64052-sign-language-numbers-1-100) *(low resolution and partial)*
+* Software [PhotoSigne](http://www.irit.fr/presto/Ressources/Photosigne/Photosigne-modeEmploi.pdf) *(Automatically adding arrows on signs from the Webcam)*
+* [Tutorial to trace a sign from a photo](http://www.irit.fr/presto/VideosLexique/Tutoriel-Carcassonne-x.mov) *(Glossary * PRESTO)
 
 Theory
 
@@ -169,8 +169,8 @@ Theory
 
 Video dictionaries
 
-* [SpreadTheSign](http://spreadthesign.com) (* extensive collection of multiline video *)
-* [Sourds.net Dictionary](http://www.sourds.net/dicolsf/) (* thousands of videos in LSF *)
+* [SpreadTheSign](http://spreadthesign.com) *(extensive collection of multiline video)*
+* [Sourds.net Dictionary](http://www.sourds.net/dicolsf/) *(thousands of videos in LSF)*
 
 Graphics tracks
 
