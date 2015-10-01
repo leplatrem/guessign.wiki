@@ -1,3 +1,3 @@
-Cette page était un brouillon. Le minisite est désormais visible ici:
+Cette page était un brouillon.
 
-# http://sbats.github.io/free-sign-language-website/
+# [Accéder au nouveau site](http://sbats.github.io/free-sign-language-website/)
