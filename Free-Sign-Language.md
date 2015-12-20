@@ -2,7 +2,7 @@
 
 > This page is a draft for the creation of our website. It was translated automatically from french, with a few manual fixes.
 
-We want to create a library of signs, universal, vectorial and free to use!
+We want to create a library of signs, universal, vectorial and free to use !
 
 ![example vectorial signs](http://img.933k.org/images/capturhph.png)
 
